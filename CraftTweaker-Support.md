@@ -25,9 +25,8 @@ Supports IIngredient. Bin underneath can catch only one of the outputs!
 ## Exchange Tablet ##
 
 Does not support <ore:x>! But I believe it will check the stack oredict.
-iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) (Consult CraftTweaker documentation for more information on zenscript types)
-`mods.embers.Alchemy.add(<output>,[<inputCenter>,<inputSide1>,<inputSide2>,<inputSide3>,<inputSide4>],iron,copper,lead,silver,dawnstone);`
-
+iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) (Consult CraftTweaker documentation for more information on zenscript types)  
+`mods.embers.Alchemy.add(<output>,[<inputCenter>,<inputSide1>,<inputSide2>,<inputSide3>,<inputSide4>],iron,copper,lead,silver,dawnstone);`  
 `mods.embers.Alchemy.remove(<output>);`
 
 ## Alchemical Mixer ##

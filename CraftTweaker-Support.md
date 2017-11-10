@@ -25,7 +25,8 @@ Supports IIngredient. Bin underneath can catch only one of the outputs!
 ## Exchange Tablet ##
 
 Does not support IOreDictEntry! But I believe it will check the stack oredict.
-iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) (Consult CraftTweaker documentation for more information on zenscript types)  
+iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) 
+(Consult CraftTweaker documentation for more information on zenscript types)  
 `mods.embers.Alchemy.add(<output>,[<inputCenter>,<inputSide1>,<inputSide2>,<inputSide3>,<inputSide4>],iron,copper,lead,silver,dawnstone);`  
 `mods.embers.Alchemy.remove(<output>);`
 
@@ -33,6 +34,7 @@ iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) (Consult C
 
 Ash is not consumed.
 Important thing to note is that there's only 4 inputs on the centrifuge, JEI properly shows all 4 inputs.
-iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) (Consult CraftTweaker documentation for more information on zenscript types)
+iron,copper,lead,silver,dawnstone must be IntRanges! (ex: `14 to 64`) 
+(Consult CraftTweaker documentation for more information on zenscript types)
 `mods.soot.AlchemicalMixer.add(<outputfluid>,[<inputfluid1>,<inputfluid2>,<inputfluid3>,...],iron,copper,lead,silver,dawnstone);`  
 `mods.soot.AlchemicalMixer.remove(<outputfluid>);`

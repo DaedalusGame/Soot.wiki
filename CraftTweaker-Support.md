@@ -1,6 +1,6 @@
 ## Stamper ##
 
-Supports OreDict for the input. Only supports Embers stamps as valid itemstacks for <stamp>.
+Supports IIngredient for the input. Supports any IIngredient as valid ingredient for <stamp> now.
 `mods.embers.Stamper.add(<output>,<liquid>,<stamp>,<input>);`  
 `mods.embers.Stamper.remove(<output>);`
 
